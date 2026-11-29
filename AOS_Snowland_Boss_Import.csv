@@ -1,0 +1,4 @@
+﻿Boss,Level,Tier,Race,Element,Archetype,HP,HP status,CMS HP,Conditional MVP HP,Source,Map,Monster ID,ATK,MATK,DEF,MDEF,Range,Interval,STR,AGI,VIT,INT,DEX,LUK
+Rimehex Shaman,120,T3,Demi-Human,Water,Spellcaster,32000000,CMS draft · MVP pending,32000000,874000000,snowfield-1.html,Snowfield 1,10000696,1870,2730,408,454,8.0,1.6,177,121,197,215,174,56
+Froststing Stalker,125,T3,Demi-Human,Water,Assassin,36000000,CMS draft · MVP pending,36000000,920000000,snowfield-2.html,Snowfield 2,10000708,2900,1460,440,390,1.5,1.25,213,177,212,129,193,62
+Frezia,170,T4,Demi-Human,Water,Spellcaster,80000000,CMS draft · MVP pending,80000000,1656000000,north-edge.html,North Edge,10000688,2930,4450,575,620,8.0,1.5,218,171,250,274,227,84

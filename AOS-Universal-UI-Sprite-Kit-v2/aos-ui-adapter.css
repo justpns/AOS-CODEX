@@ -1,0 +1,99 @@
+/* Universal, project-overridable theme layer for AOS-Universal-UI-Sprite-Sheet.svg */
+:root,
+[data-ui-theme="aos"] {
+  --ui-accent: #C4A36B;
+  --ui-accent-strong: #A67A39;
+  --ui-ornament: #E8C77F;
+  --ui-text: #F2EBDD;
+  --ui-surface: #211C17;
+  --ui-surface-raised: #302820;
+  --ui-button-fill: #49351D;
+  --ui-focus: #F2C46D;
+  --ui-ribbon-city: #253F68;
+  --ui-ribbon-nature: #285340;
+  --ui-ribbon-magic: #503776;
+  --ui-ribbon-danger: #733B46;
+  --ui-scale: 1;
+  --ui-icon-size: 24px;
+  --ui-touch-target: 44px;
+  --ui-radius: 8px;
+}
+
+/* Optional palette presets. Choose one on a project root or create your own. */
+[data-ui-theme="forest"] {
+  --ui-accent: #8BBF7A;
+  --ui-accent-strong: #4D8052;
+  --ui-ornament: #B7D5A4;
+  --ui-text: #F0F4E9;
+  --ui-surface: #172019;
+  --ui-surface-raised: #25352A;
+  --ui-button-fill: #263D2B;
+  --ui-focus: #D1F29B;
+  --ui-ribbon-city: #35634D;
+  --ui-ribbon-nature: #416D3B;
+  --ui-ribbon-magic: #49664B;
+  --ui-ribbon-danger: #784A43;
+}
+[data-ui-theme="arcane"] {
+  --ui-accent: #A58AE7;
+  --ui-accent-strong: #7657C1;
+  --ui-ornament: #D4BFFF;
+  --ui-text: #F0EAFE;
+  --ui-surface: #1B1526;
+  --ui-surface-raised: #2A2038;
+  --ui-button-fill: #382457;
+  --ui-focus: #D9C4FF;
+  --ui-ribbon-city: #3E487A;
+  --ui-ribbon-nature: #345D58;
+  --ui-ribbon-magic: #604495;
+  --ui-ribbon-danger: #78405C;
+}
+
+.ui-sprite {
+  display: inline-block;
+  width: calc(var(--ui-icon-size) * var(--ui-scale));
+  height: calc(var(--ui-icon-size) * var(--ui-scale));
+  overflow: visible;
+  color: var(--ui-accent);
+  fill: none;
+  stroke: currentColor;
+  vertical-align: middle;
+}
+.ui-sprite--ornament { color: var(--ui-ornament); }
+.ui-sprite--ribbon { width: calc(64px * var(--ui-scale)); height: calc(108px * var(--ui-scale)); }
+.ui-sprite--toggle { width: calc(56px * var(--ui-scale)); height: calc(32px * var(--ui-scale)); }
+.ui-sprite--divider { width: 100%; height: 24px; color: var(--ui-ornament); }
+.ui-sprite--frame { width: 100%; height: 100%; color: var(--ui-ornament); }
+.ui-sprite--button { width: 100%; height: 100%; color: var(--ui-ornament); --sprite-button-fill: var(--ui-button-fill); }
+.ui-button-frame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.ui-action {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  min-width: 180px;
+  min-height: var(--ui-touch-target);
+  padding: 10px 26px;
+  border: 0;
+  border-radius: var(--ui-radius);
+  background: transparent;
+  color: var(--ui-text);
+  font: inherit;
+  text-decoration: none;
+  isolation: isolate;
+}
+.ui-action__label { position: relative; z-index: 1; }
+.ui-action:hover { filter: brightness(1.12); }
+.ui-action:active { transform: translateY(1px); }
+.ui-action:focus-visible { outline: 2px solid var(--ui-focus); outline-offset: 4px; }
+.ui-action[aria-disabled="true"] { opacity: .48; pointer-events: none; }
+@media (max-width: 640px) {
+  :root { --ui-scale: 1.08; }
+  .ui-action { min-width: 0; width: 100%; min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

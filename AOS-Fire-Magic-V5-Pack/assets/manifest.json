@@ -1,0 +1,76 @@
+{
+  "source": "AOS V4 Fire VFX assets",
+  "assets": {
+    "fire_impact_flipbook": {
+      "file": "fire_impact_flipbook.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "frames": 16
+    },
+    "fire_ground": {
+      "file": "fire_ground.png",
+      "size": [
+        256,
+        256
+      ],
+      "frames": 1
+    },
+    "fire_particles": {
+      "file": "fire_particles.png",
+      "size": [
+        256,
+        256
+      ],
+      "frames": 1
+    },
+    "glow": {
+      "file": "glow.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1
+    },
+    "fire_impact": {
+      "file": "fire_impact.png",
+      "size": [
+        256,
+        256
+      ],
+      "frames": 1
+    },
+    "smoke": {
+      "file": "smoke.png",
+      "size": [
+        512,
+        512
+      ],
+      "frames": 16
+    },
+    "fire_noise": {
+      "file": "fire_noise.png",
+      "size": [
+        128,
+        128
+      ],
+      "frames": 1
+    }
+  },
+  "skills": {
+    "ring": {
+      "radius": 5,
+      "duration": 7,
+      "cast": 2.5,
+      "hits": 3
+    },
+    "wall": {
+      "length": 7,
+      "duration": 5,
+      "cast": 2,
+      "hits": 10
+    }
+  },
+  "note": "Visual-only Ring of Fire and Firewall preview; procedural shader is not a fluid simulation. Projectile assets are excluded. Wall width and hit spacing are preview assumptions."
+}

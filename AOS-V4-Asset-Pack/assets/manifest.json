@@ -1,0 +1,262 @@
+{
+  "fire_projectile.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "fire_projectile_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": true,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "fire_impact.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "fire_impact_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": false,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "fire_ground.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "fire_particles.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "ice_projectile.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "ice_projectile_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": true,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "ice_impact.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "ice_impact_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": false,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "ice_ground.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "ice_particles.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "lightning_projectile.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "lightning_projectile_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": true,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "lightning_impact.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "lightning_impact_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": false,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "lightning_ground.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "lightning_particles.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "earth_projectile.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "earth_projectile_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": true,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "earth_impact.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "earth_impact_flipbook.png": {
+    "size": [
+      1024,
+      1024
+    ],
+    "frameSize": [
+      256,
+      256
+    ],
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "loop": false,
+    "source": "procedural warp of existing sprite; not hand-painted simulation"
+  },
+  "earth_ground.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "earth_particles.png": {
+    "size": [
+      256,
+      256
+    ],
+    "source": "existing AOS sprite, alpha cleanup"
+  },
+  "glow.png": {
+    "size": [
+      128,
+      128
+    ],
+    "frames": 1,
+    "frameSize": [
+      128,
+      128
+    ],
+    "columns": 1,
+    "rows": 1,
+    "source": "procedural"
+  },
+  "smoke.png": {
+    "size": [
+      512,
+      512
+    ],
+    "frames": 16,
+    "frameSize": [
+      128,
+      128
+    ],
+    "columns": 4,
+    "rows": 4,
+    "source": "procedural"
+  }
+}
